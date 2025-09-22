@@ -1,0 +1,8 @@
+# Python Virtual Environment 
+venv/ 
+ 
+# Python cache files 
+_pycache_/ 
+ 
+# Serialized Machine Learning models and data 
+*.pkl
